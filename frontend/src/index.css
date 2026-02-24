@@ -1,0 +1,47 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-clay-bg text-clay-text font-sans min-h-screen antialiased;
+  }
+}
+
+@layer components {
+  /* Clay Card Component */
+  .clay-card {
+    @apply bg-clay-card rounded-clay shadow-clay-outer shadow-clay-inner;
+  }
+  
+  /* Clay Input Component */
+  .clay-input {
+    @apply w-full bg-[#eef2f6] rounded-xl px-4 py-3 outline-none text-clay-text 
+           shadow-[inset_4px_4px_8px_rgba(163,177,198,0.5),inset_-4px_-4px_8px_rgba(255,255,255,0.9)]
+           focus:shadow-[inset_6px_6px_12px_rgba(163,177,198,0.6),inset_-6px_-6px_12px_rgba(255,255,255,1)];
+    transition: all 0.2s ease-in-out;
+  }
+
+  /* Clay Button Component (Teal/Primary) */
+  .clay-button {
+    @apply px-6 py-3 rounded-full font-bold transition-all duration-200;
+    @apply bg-clay-primary text-[#wht] text-white; /* Teal primary */
+    box-shadow: 6px 6px 12px 0px rgba(163,177,198,0.5), -6px -6px 12px 0px rgba(255,255,255,0.8);
+  }
+  
+  .clay-button:active {
+    box-shadow: inset 4px 4px 8px 0px rgba(163,177,198,0.4), inset -4px -4px 8px 0px rgba(255,255,255,0.6);
+    transform: scale(0.98);
+  }
+
+  .clay-button-secondary {
+    @apply px-6 py-3 rounded-full font-bold transition-all duration-200;
+    @apply bg-clay-card text-clay-text;
+    box-shadow: 6px 6px 12px 0px rgba(163,177,198,0.5), -6px -6px 12px 0px rgba(255,255,255,0.8);
+  }
+
+  .clay-button-secondary:active {
+    box-shadow: inset 4px 4px 8px 0px rgba(163,177,198,0.4), inset -4px -4px 8px 0px rgba(255,255,255,0.6);
+    transform: scale(0.98);
+  }
+}

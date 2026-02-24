@@ -1,0 +1,4 @@
+﻿src/context/AuthContext.tsx(1,54): error TS6133: 'useEffect' is declared but its value is never read.
+src/pages/DoctorDashboard.tsx(1,1): error TS6133: 'React' is declared but its value is never read.
+src/pages/DoctorDashboard.tsx(6,13): error TS6133: 'user' is declared but its value is never read.
+src/pages/PatientDashboard.tsx(1,1): error TS6192: All imports in import declaration are unused.

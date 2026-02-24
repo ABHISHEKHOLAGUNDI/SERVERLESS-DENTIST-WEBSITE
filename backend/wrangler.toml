@@ -1,0 +1,10 @@
+name = "backend"
+compatibility_date = "2024-04-03"
+
+[vars]
+JWT_SECRET = "super-secret-key-change-in-prod"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "dentalcare"
+database_id = "local-dentalcare-db"
